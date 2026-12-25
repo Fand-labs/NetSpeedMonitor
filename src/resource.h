@@ -1,0 +1,12 @@
+#pragma once
+#define IDI_APPICON 101
+#define IDD_SETTINGS 200
+#define IDC_IFACE 201
+#define IDC_INTERVAL 202
+#define IDC_TRANSP 203
+#define IDC_STARTUP 204
+#define IDC_COLOR_DL 205
+#define IDC_COLOR_UL 206
+#define IDC_OK 207
+#define IDC_CANCEL 208
+#define IDC_MON_INTERVAL_LABEL 209
